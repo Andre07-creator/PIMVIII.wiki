@@ -1,0 +1,2 @@
+Welcome to the PIMVIII wiki!
+Este é o ultimo trabalho da faculdade de análise de desenvolvimento de sistemas. O seu objetivo consiste em criar uma interface em xml (que não precisa ser funcional) de um sistema de cadastro comum usando o CRUD, e através dela modelar um banco de dados e as classes de acordo com o diagrama que foi dado! 
